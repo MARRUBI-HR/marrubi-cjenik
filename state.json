@@ -1,5 +1,5 @@
 {
-  "counter": 87,
+  "counter": 88,
   "published": [
     {
       "stem": "webshop_Cehovska-12-42000-Varaždin_P-01_55_22.11.2026_12-11",
@@ -132,6 +132,10 @@
     {
       "stem": "webshop_Cehovska-12-42000-Varaždin_P-01_87_25.12.2026_11-19",
       "time": "2026-12-25T11:19:49.900324+01:00"
+    },
+    {
+      "stem": "webshop_Cehovska-12-42000-Varaždin_P-01_88_26.12.2026_10-48",
+      "time": "2026-12-26T10:48:03.492126+01:00"
     }
   ]
 }
